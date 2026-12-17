@@ -22,3 +22,7 @@ elementary-l10n = "elementary_l10n.app:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.data-files]
+"share/icons/hicolor/scalable/apps" = ["data/icons/se.danielnylander.TranslationStatus.svg"]
+"share/applications" = ["data/se.danielnylander.TranslationStatus.desktop"]
